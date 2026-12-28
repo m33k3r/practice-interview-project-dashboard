@@ -1,4 +1,4 @@
-if Project.none?
+if Rails.env.development? && Project.none?
   Project.create!(name: "Mobile launch", lead: "Ari", pinned: true)
   Project.create!(name: "Warehouse move", lead: "Jules", pinned: false)
   Project.create!(name: "Brand refresh", lead: "Mina", pinned: false)
