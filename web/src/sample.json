@@ -1,0 +1,8 @@
+[
+  {"id": 1, "name": "Mobile launch", "lead": "Ari", "pinned": true, "progress": {"completed": 0, "total": 3}},
+  {"id": 2, "name": "Warehouse move", "lead": "Jules", "pinned": false, "progress": {"completed": 1, "total": 3}},
+  {"id": 3, "name": "Brand refresh", "lead": "Mina", "pinned": false, "progress": {"completed": 0, "total": 0}},
+  {"id": 4, "name": "Partner API", "lead": "Kai", "pinned": false, "progress": {"completed": 3, "total": 3}},
+  {"id": 5, "name": "Help center", "lead": "Ari", "pinned": false, "progress": {"completed": 0, "total": 3}},
+  {"id": 6, "name": "New office", "lead": "Mina", "pinned": false, "progress": {"completed": 1, "total": 3}}
+]
